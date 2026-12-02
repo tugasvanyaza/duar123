@@ -1,0 +1,6 @@
+{
+  "name": "Lentera Empat — Portal Inovasi SDG 4",
+  "description": "Aplikasi web interaktif bertema SDG 4 Pendidikan Berkualitas untuk eksplorasi target global, simulasi ekosistem sekolah inklusif, dan rancangan aksi inovasi siswa kelas XI.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
